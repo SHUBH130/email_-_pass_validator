@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="validator.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Email and Password Validator</h2>
+        <br>
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email" >Email :</label>
+                <br>
+                <input type="text" id="email" placeholder="Insert your email">
+                <br>
+                <small class="error" id="emailError"></small>
+            </div>
+            <br>
+            <div class="form-group">
+                <label for="password" >Password :</label>
+                <br>
+                <input type="password" id="password" placeholder="Insert your password">
+                <br>
+                <small class="error" id="passwordError"></small>
+            </div>
+            <br>
+            <button type="submit">Validate</button>
+        </form>
+
+        <div id="resultMessage"></div>
+    </div>
+    <script src="validator.js"></script>
+</body>
+</html>
